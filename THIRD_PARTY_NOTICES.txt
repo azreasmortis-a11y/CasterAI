@@ -1,0 +1,46 @@
+CasterAI 0.4.0 — компоненты / components
+
+РУССКИЙ
+
+CasterAI — Azureusus. Лицензия GNU GPL версии 3.
+Текст: licenses/CASTERAI_GPL3.txt. Исходники: CasterAI/.
+
+SpellForce Spell Framework 5.0.2-RC — muddykat-tech и участники проекта.
+Включён неизменённый официальный выпуск. Лицензия GNU GPL версии 3.
+Текст: licenses/SFSF_GPL3.txt. Полные исходники соответствующего тега: SFSF/.
+
+Загрузчик DirectInput (dinput8.dll) — Caster AI contributors, copyright (c) 2026.
+Лицензия MIT: licenses/BOOTSTRAP_MIT.txt.
+Исходный код и средства сборки: CasterAI/src/loader.cpp и CasterAI/tools/.
+
+Уведомления об авторских правах, лицензиях и исключении для runtime-библиотек GCC
+сохранены в licenses/GCC_RUNTIME_NOTICES.txt.
+
+Все пути к исходникам относятся к отдельному архиву CasterAI_0.4.0_Sources.zip,
+поставляемому вместе с выпуском. Оригинальные тексты лицензий находятся в licenses.
+
+ENGLISH
+
+CasterAI — Azureusus. GNU GPL version 3.
+License: licenses/CASTERAI_GPL3.txt. Corresponding source: CasterAI/.
+
+SpellForce Spell Framework 5.0.2-RC — muddykat-tech and contributors.
+The exact official release is included. GNU GPL version 3.
+License: licenses/SFSF_GPL3.txt. Complete tagged source: SFSF/.
+
+Standalone DirectInput bootstrap (dinput8.dll) — Caster AI contributors,
+copyright (c) 2026. MIT License: licenses/BOOTSTRAP_MIT.txt.
+Source and build tools: CasterAI/src/loader.cpp and CasterAI/tools/.
+
+GCC/library copyright, license and runtime-exception notices are retained in
+licenses/GCC_RUNTIME_NOTICES.txt.
+
+All source paths refer to the separate CasterAI_0.4.0_Sources.zip archive
+distributed alongside this release. Original license texts are in licenses.
+
+Official SFSF release / официальный выпуск:
+https://github.com/muddykat-tech/Spellforce-Spell-Framework/releases/tag/v5.0.2-RC
+
+
+Inno Setup installer engine: Jordan Russell and Martijn Laan.
+License: licenses/INNO_SETUP.txt. https://jrsoftware.org/
