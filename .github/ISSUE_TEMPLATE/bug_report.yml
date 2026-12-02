@@ -11,8 +11,8 @@ body:
   - type: input
     id: versions
     attributes:
-      label: "Game and mod versions / Версии игры и мода"
-      placeholder: "SpellForce Platinum 1.61.11213 (publictest), CasterAI 0.4.0"
+      label: "CasterAI version / Версия CasterAI"
+      placeholder: "0.4.0"
     validations:
       required: true
   - type: textarea
