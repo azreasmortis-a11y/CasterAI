@@ -1,0 +1,38 @@
+name: "Bug report / Сообщить об ошибке"
+description: "Send reproduction steps and a diagnostic log / Приложите шаги воспроизведения и лог диагностики"
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Follow the [bug reporting guide (English)](https://github.com/azreasmortis-a11y/CasterAI/blob/main/docs/REPORTING_BUGS.md#english) to reproduce the issue and enable diagnostics.
+
+        Как воспроизвести ошибку и включить диагностику, описано в [руководстве на русском](https://github.com/azreasmortis-a11y/CasterAI/blob/main/docs/REPORTING_BUGS.md#русский).
+  - type: input
+    id: versions
+    attributes:
+      label: "Game and mod versions / Версии игры и мода"
+      placeholder: "SpellForce Platinum 1.61.11213 (publictest), CasterAI 0.4.0"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "Steps to reproduce / Шаги воспроизведения"
+      description: "Include the map or save, units and orders. / Укажите карту или сохранение, юнитов и отданные приказы."
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: "Expected and actual behavior / Ожидаемое и фактическое поведение"
+      description: "What did you expect and what happened instead? / Чего вы ожидали и что произошло?"
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostic-log
+    attributes:
+      label: "Diagnostic log / Лог диагностики"
+      description: 'Attach the `sfsf.log` from the run with diagnostics enabled. It is in the game folder next to `SpellForce.exe`. / Приложите `sfsf.log` из запуска с включённой диагностикой. Файл находится в папке игры рядом со `SpellForce.exe`.'
+    validations:
+      required: true
