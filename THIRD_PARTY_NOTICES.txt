@@ -1,46 +1,40 @@
-CasterAI 0.4.0 — компоненты / components
+CasterAI 0.9.2 — Сторонние компоненты
 
-РУССКИЙ
+Автор CasterAI и ArmyHUD — Azureusus. CasterAI распространяется по GNU GPL версии 3.
+Пути к исходникам и лицензиям ниже указаны относительно архива CasterAI_0.9.2_Sources.zip.
+Инструкция по сборке находится в BUILD.md.
 
-CasterAI — Azureusus. Лицензия GNU GPL версии 3.
-Текст: licenses/CASTERAI_GPL3.txt. Исходники: CasterAI/.
+SpellForce Spell Framework — muddykat-tech и участники проекта, GNU GPL версии 3.
+В сборке 5.2.0-RC от 19 декабря 2026 года исправлены обработка отсутствующих описаний
+способностей в подсказке портрета и номер версии в меню. Для совместимых прежних
+установок сохранена исходная версия 5.0.2-RC. Полный список компонентов,
+ссылки на версии и сведения о лицензиях приведены ниже.
 
-SpellForce Spell Framework 5.0.2-RC — muddykat-tech и участники проекта.
-Включён неизменённый официальный выпуск. Лицензия GNU GPL версии 3.
-Текст: licenses/SFSF_GPL3.txt. Полные исходники соответствующего тега: SFSF/.
+CasterAI 0.9.2 for SpellForce Platinum
 
-Загрузчик DirectInput (dinput8.dll) — Caster AI contributors, copyright (c) 2026.
-Лицензия MIT: licenses/BOOTSTRAP_MIT.txt.
-Исходный код и средства сборки: CasterAI/src/loader.cpp и CasterAI/tools/.
+CasterAI and ArmyHUD: Azureusus. CasterAI is distributed under the GNU
+General Public License version 3. See licenses/CASTERAI_GPL3.txt.
+The corresponding CasterAI_0.9.2_Sources.zip contains the game module,
+ArmyHUD, build scripts, and installer source. Start with BUILD.md.
 
-Уведомления об авторских правах, лицензиях и исключении для runtime-библиотек GCC
-сохранены в licenses/GCC_RUNTIME_NOTICES.txt.
+SpellForce Spell Framework (SFSF) by muddykat-tech and contributors.
+See licenses/SFSF_GPL3.txt. The default runtime is based on 5.2.0-RC,
+commit 7aced495386fec4712687e402406a305d20d673b. On 2026-12-19 the
+CasterAI project fixed formatting of missing ability descriptions
+in the portrait and corrected the stale menu version to 5.2.0-RC.
+See third_party/SFSF, tools/sfsf_portrait.patch and
+tools/portrait_runtime.py for the source, patch and build recipe.
+https://github.com/muddykat-tech/Spellforce-Spell-Framework/releases/tag/v5.2.0-RC
 
-Все пути к исходникам относятся к отдельному архиву CasterAI_0.4.0_Sources.zip,
-поставляемому вместе с выпуском. Оригинальные тексты лицензий находятся в licenses.
-
-ENGLISH
-
-CasterAI — Azureusus. GNU GPL version 3.
-License: licenses/CASTERAI_GPL3.txt. Corresponding source: CasterAI/.
-
-SpellForce Spell Framework 5.0.2-RC — muddykat-tech and contributors.
-The exact official release is included. GNU GPL version 3.
-License: licenses/SFSF_GPL3.txt. Complete tagged source: SFSF/.
-
-Standalone DirectInput bootstrap (dinput8.dll) — Caster AI contributors,
-copyright (c) 2026. MIT License: licenses/BOOTSTRAP_MIT.txt.
-Source and build tools: CasterAI/src/loader.cpp and CasterAI/tools/.
-
-GCC/library copyright, license and runtime-exception notices are retained in
-licenses/GCC_RUNTIME_NOTICES.txt.
-
-All source paths refer to the separate CasterAI_0.4.0_Sources.zip archive
-distributed alongside this release. Original license texts are in licenses.
-
-Official SFSF release / официальный выпуск:
+For compatible legacy installations the package retains the original
+5.0.2-RC runtime. See third_party/SFSF_5_0_2 and its provenance folder.
 https://github.com/muddykat-tech/Spellforce-Spell-Framework/releases/tag/v5.0.2-RC
 
+DirectInput bootstrap: copyright (c) 2026 Caster AI contributors.
+See licenses/BOOTSTRAP_MIT.txt and third_party/bootstrap in the sources.
+GCC runtime notices: licenses/GCC_RUNTIME_NOTICES.txt.
 
-Inno Setup installer engine: Jordan Russell and Martijn Laan.
-License: licenses/INNO_SETUP.txt. https://jrsoftware.org/
+Inno Setup: Jordan Russell and Martijn Laan. See licenses/INNO_SETUP.txt.
+CPython: Python Software Foundation and contributors. The Windows GUI
+installer includes a private Python runtime for installation and removal.
+Its distribution contains the Python license and third-party notices.
