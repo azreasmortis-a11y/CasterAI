@@ -6,7 +6,11 @@ CasterAI improves spellcasting, healing and group movement in single-player Spel
 
 **[Download the CasterAI 0.9.2 installer](https://github.com/azreasmortis-a11y/CasterAI/releases/download/v0.9.2/CasterAI_0.9.2_Installer.zip)**
 
+CasterAI 0.9.2 has been ported to **SpellForce Spell Framework (SFSF) 5.2.0-RC**. The framework is included in the installer.
+
 CasterAI has been tested with **Reimagined**. It should also work with other mods that leave unit behavior unchanged.
+
+If you use other mods, **install CasterAI last**.
 
 Requires **SpellForce Platinum 1.61.11213 (publictest)** on 64-bit Windows. Close the game, extract the ZIP, run `CasterAI_0.9.2_Setup.exe` and select the folder containing `SpellForce.exe`. Start the game as usual.
 
@@ -25,7 +29,11 @@ CasterAI улучшает применение заклинаний, лечен�
 
 **[Скачать установщик CasterAI 0.9.2](https://github.com/azreasmortis-a11y/CasterAI/releases/download/v0.9.2/CasterAI_0.9.2_Installer.zip)**
 
+CasterAI 0.9.2 перенесён на **SpellForce Spell Framework (SFSF) 5.2.0-RC**. Фреймворк входит в комплект установщика.
+
 Совместимость с **Reimagined** проверена. CasterAI также должен работать с другими модами, которые не меняют поведение юнитов.
+
+Если вы используете другие моды, **устанавливайте CasterAI в последнюю очередь**.
 
 Требуется **SpellForce Platinum 1.61.11213 (publictest)** и 64-разрядная Windows. Закройте игру, распакуйте ZIP и запустите `CasterAI_0.9.2_Setup.exe`. Укажите папку с `SpellForce.exe`. После установки запускайте игру как обычно.
 
