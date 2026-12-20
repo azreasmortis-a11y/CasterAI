@@ -6,6 +6,8 @@ CasterAI improves spellcasting, healing and group movement in single-player Spel
 
 **[Download the CasterAI 0.9.2 installer](https://github.com/azreasmortis-a11y/CasterAI/releases/download/v0.9.2/CasterAI_0.9.2_Installer.zip)**
 
+CasterAI has been tested with **Reimagined**. It should also work with other mods that leave unit behavior unchanged.
+
 Requires **SpellForce Platinum 1.61.11213 (publictest)** on 64-bit Windows. Close the game, extract the ZIP, run `CasterAI_0.9.2_Setup.exe` and select the folder containing `SpellForce.exe`. Start the game as usual.
 
 - [Watch the demo on YouTube](https://www.youtube.com/watch?v=YC3_d2e1tok)
@@ -22,6 +24,8 @@ For the complete source and build instructions, download `CasterAI_0.9.2_Sources
 CasterAI улучшает применение заклинаний, лечение и движение отрядов в одиночной игре SpellForce Platinum. Панель ArmyHUD добавляет пять построений, три стойки, управление маршрутами и заклинаниями. При включённой панели Ctrl+V вставляет текст в игровую консоль.
 
 **[Скачать установщик CasterAI 0.9.2](https://github.com/azreasmortis-a11y/CasterAI/releases/download/v0.9.2/CasterAI_0.9.2_Installer.zip)**
+
+Совместимость с **Reimagined** проверена. CasterAI также должен работать с другими модами, которые не меняют поведение юнитов.
 
 Требуется **SpellForce Platinum 1.61.11213 (publictest)** и 64-разрядная Windows. Закройте игру, распакуйте ZIP и запустите `CasterAI_0.9.2_Setup.exe`. Укажите папку с `SpellForce.exe`. После установки запускайте игру как обычно.
 
